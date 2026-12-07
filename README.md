@@ -9,12 +9,12 @@ I make videos on YouTube and like to program and play video games in my free tim
 ### 📺 Latest YouTube Videos
 
 <!-- BEGIN YOUTUBE-CARDS -->
+[![Create Minecraft Mods WITHOUT CODING!! - E07 - Advanced Procedures! | UPDATED MCreator Tutorial](https://ytcards.demolab.com/?id=MKdJoiah9AI&title=Create+Minecraft+Mods+WITHOUT+CODING%21%21+-+E07+-+Advanced+Procedures%21+%7C+UPDATED+MCreator+Tutorial&lang=en&timestamp=1796606789&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5 "Create Minecraft Mods WITHOUT CODING!! - E07 - Advanced Procedures! | UPDATED MCreator Tutorial")](https://www.youtube.com/watch?v=MKdJoiah9AI)
 [![Why I don't stream more often](https://ytcards.demolab.com/?id=cUq2DBinApQ&title=Why+I+don%27t+stream+more+often&lang=en&timestamp=1796566515&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5 "Why I don't stream more often")](https://www.youtube.com/shorts/cUq2DBinApQ)
 [![Finding diamonds](https://ytcards.demolab.com/?id=lQ8_6EEtHJg&title=Finding+diamonds&lang=en&timestamp=1796480113&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5 "Finding diamonds")](https://www.youtube.com/shorts/lQ8_6EEtHJg)
 [![I built a Wizard Tower in Minecraft 1.8](https://ytcards.demolab.com/?id=BtDzHvG3bAo&title=I+built+a+Wizard+Tower+in+Minecraft+1.8&lang=en&timestamp=1796412121&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5 "I built a Wizard Tower in Minecraft 1.8")](https://www.youtube.com/watch?v=BtDzHvG3bAo)
 [![Gimmicks](https://ytcards.demolab.com/?id=6uoQtwuFjvQ&title=Gimmicks&lang=en&timestamp=1796393707&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5 "Gimmicks")](https://www.youtube.com/shorts/6uoQtwuFjvQ)
 [![Sad Trombone](https://ytcards.demolab.com/?id=WsiUdtlx3qA&title=Sad+Trombone&lang=en&timestamp=1796307327&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5 "Sad Trombone")](https://www.youtube.com/shorts/WsiUdtlx3qA)
-[![Alt+F4](https://ytcards.demolab.com/?id=DQq-Xeluqug&title=Alt%2BF4&lang=en&timestamp=1796220923&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5 "Alt+F4")](https://www.youtube.com/shorts/DQq-Xeluqug)
 <!-- END YOUTUBE-CARDS -->
 
 [![More Videos](https://img.shields.io/badge/More%20Videos-2962FF?style=for-the-badge&logo=youtube)](https://youtube.com/modmonster)
