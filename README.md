@@ -29,11 +29,11 @@ I make videos on YouTube and like to program and play video games in my free tim
 <summary>Recent GitHub Activity</summary>
 
 <!--START_SECTION:activity-->
-1. ℹ️ Labeled issue [#79](https://github.com/ModMonster/MineGIT/issues/79) in [ModMonster/MineGIT](https://github.com/ModMonster/MineGIT)
-2. ℹ️ Labeled issue [#78](https://github.com/ModMonster/MineGIT/issues/78) in [ModMonster/MineGIT](https://github.com/ModMonster/MineGIT)
-3. 🔒 Closed issue [#75](https://github.com/ModMonster/MineGIT/issues/75) in [ModMonster/MineGIT](https://github.com/ModMonster/MineGIT)
-4. 🗣 Commented on [#75](https://github.com/ModMonster/MineGIT/issues/75#issuecomment-7425636369) in [ModMonster/MineGIT](https://github.com/ModMonster/MineGIT)
-5. 🔒 Closed issue [#77](https://github.com/ModMonster/MineGIT/issues/77) in [ModMonster/MineGIT](https://github.com/ModMonster/MineGIT)
+1. 🚀 Published release [v2.8.1](https://github.com/ModMonster/chicken_thoughts/releases/tag/v2.8.1) in [ModMonster/chicken_thoughts](https://github.com/ModMonster/chicken_thoughts)
+2. 🚀 Published release [v2.8.0](https://github.com/ModMonster/chicken_thoughts/releases/tag/v2.8.0) in [ModMonster/chicken_thoughts](https://github.com/ModMonster/chicken_thoughts)
+3. ℹ️ Labeled issue [#79](https://github.com/ModMonster/MineGIT/issues/79) in [ModMonster/MineGIT](https://github.com/ModMonster/MineGIT)
+4. ℹ️ Labeled issue [#78](https://github.com/ModMonster/MineGIT/issues/78) in [ModMonster/MineGIT](https://github.com/ModMonster/MineGIT)
+5. 🔒 Closed issue [#75](https://github.com/ModMonster/MineGIT/issues/75) in [ModMonster/MineGIT](https://github.com/ModMonster/MineGIT)
 <!--END_SECTION:activity-->
 
 
